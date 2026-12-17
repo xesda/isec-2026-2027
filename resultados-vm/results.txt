@@ -1,73 +1,73 @@
 # E1 rtt=20
-rtt=20 RESULT handshake proto=h2 mode=full n=30 ttfb_mean=67.9 med=67.8 p90=69.0 min=66.7 max=69.9 resumed=0 used0rtt=0
+rtt=20 RESULT handshake proto=h2 mode=full n=30 ttfb_mean=67.7 med=67.6 p90=68.7 min=66.3 max=69.5 resumed=0 used0rtt=0
 # E1 rtt=20
-rtt=20 RESULT handshake proto=h2 mode=resume n=30 ttfb_mean=67.6 med=67.4 p90=68.9 min=66.4 max=69.6 resumed=30 used0rtt=0
+rtt=20 RESULT handshake proto=h2 mode=resume n=30 ttfb_mean=67.4 med=67.2 p90=68.2 min=66.1 max=69.9 resumed=30 used0rtt=0
 # E1 rtt=20
-rtt=20 RESULT handshake proto=h3 mode=full n=30 ttfb_mean=47.3 med=47.2 p90=48.2 min=46.3 max=49.9 resumed=0 used0rtt=0
+rtt=20 RESULT handshake proto=h3 mode=full n=30 ttfb_mean=47.4 med=47.2 p90=48.5 min=46.6 max=51.2 resumed=0 used0rtt=0
 # E1 rtt=20
-rtt=20 RESULT handshake proto=h3 mode=resume n=30 ttfb_mean=25.3 med=25.1 p90=26.0 min=24.6 max=27.1 resumed=30 used0rtt=30
+rtt=20 RESULT handshake proto=h3 mode=resume n=30 ttfb_mean=25.1 med=25.0 p90=25.7 min=24.4 max=26.7 resumed=30 used0rtt=30
 # E1 rtt=50
-rtt=50 RESULT handshake proto=h2 mode=full n=30 ttfb_mean=158.3 med=158.4 p90=159.1 min=157.3 max=160.1 resumed=0 used0rtt=0
+rtt=50 RESULT handshake proto=h2 mode=full n=30 ttfb_mean=158.1 med=158.2 p90=158.7 min=157.0 max=159.1 resumed=0 used0rtt=0
 # E1 rtt=50
-rtt=50 RESULT handshake proto=h2 mode=resume n=30 ttfb_mean=158.2 med=158.2 p90=159.1 min=156.5 max=159.5 resumed=30 used0rtt=0
+rtt=50 RESULT handshake proto=h2 mode=resume n=30 ttfb_mean=157.7 med=157.8 p90=158.3 min=156.9 max=158.8 resumed=30 used0rtt=0
 # E1 rtt=50
-rtt=50 RESULT handshake proto=h3 mode=full n=30 ttfb_mean=107.8 med=107.8 p90=109.2 min=106.7 max=109.6 resumed=0 used0rtt=0
+rtt=50 RESULT handshake proto=h3 mode=full n=30 ttfb_mean=107.8 med=107.5 p90=108.4 min=106.8 max=110.9 resumed=0 used0rtt=0
 # E1 rtt=50
-rtt=50 RESULT handshake proto=h3 mode=resume n=30 ttfb_mean=55.1 med=55.1 p90=55.9 min=54.4 max=56.4 resumed=30 used0rtt=30
+rtt=50 RESULT handshake proto=h3 mode=resume n=30 ttfb_mean=55.1 med=55.1 p90=55.6 min=54.3 max=57.3 resumed=30 used0rtt=30
 # E1 rtt=100
-rtt=100 RESULT handshake proto=h2 mode=full n=30 ttfb_mean=308.3 med=308.2 p90=309.8 min=306.8 max=310.2 resumed=0 used0rtt=0
+rtt=100 RESULT handshake proto=h2 mode=full n=30 ttfb_mean=307.7 med=307.8 p90=308.3 min=306.9 max=309.1 resumed=0 used0rtt=0
 # E1 rtt=100
-rtt=100 RESULT handshake proto=h2 mode=resume n=30 ttfb_mean=308.0 med=308.1 p90=308.8 min=306.6 max=310.1 resumed=30 used0rtt=0
+rtt=100 RESULT handshake proto=h2 mode=resume n=30 ttfb_mean=307.6 med=307.5 p90=308.4 min=306.7 max=309.8 resumed=30 used0rtt=0
 # E1 rtt=100
-rtt=100 RESULT handshake proto=h3 mode=full n=30 ttfb_mean=208.1 med=208.0 p90=209.1 min=206.7 max=210.1 resumed=0 used0rtt=0
+rtt=100 RESULT handshake proto=h3 mode=full n=30 ttfb_mean=207.3 med=207.2 p90=208.4 min=206.2 max=209.5 resumed=0 used0rtt=0
 # E1 rtt=100
-rtt=100 RESULT handshake proto=h3 mode=resume n=30 ttfb_mean=106.9 med=106.9 p90=107.6 min=106.0 max=108.7 resumed=30 used0rtt=30
-loss=0 RESULT hol proto=h2 tag=loss0 streams=8 size=131072 n=15 fails=0 total_mean=611.7 total_med=611.3 total_p90=614.1 total_min=608.2 total_max=615.4 stream_mean=592.9 stream_med=609.2 stream_p90=614.9
-loss=0 RESULT hol proto=h3 tag=loss0 streams=8 size=131072 n=15 fails=0 total_mean=549.9 total_med=549.9 total_p90=550.8 total_min=548.5 total_max=551.8 stream_mean=543.2 stream_med=548.2 stream_p90=550.1
-loss=1 RESULT hol proto=h2 tag=loss1 streams=8 size=131072 n=15 fails=0 total_mean=1985.0 total_med=1484.7 total_p90=3882.1 total_min=657.0 total_max=4468.0 stream_mean=1902.9 stream_med=1173.1 stream_p90=3996.8
-loss=1 RESULT hol proto=h3 tag=loss1 streams=8 size=131072 n=15 fails=0 total_mean=734.5 total_med=562.1 total_p90=982.2 total_min=549.5 total_max=1676.8 stream_mean=721.8 stream_med=559.1 stream_p90=1462.0
-loss=2 RESULT hol proto=h2 tag=loss2 streams=8 size=131072 n=15 fails=0 total_mean=4230.9 total_med=4064.0 total_p90=5689.8 total_min=2003.9 total_max=7553.2 stream_mean=3990.9 stream_med=3795.5 stream_p90=6495.8
-loss=2 RESULT hol proto=h3 tag=loss2 streams=8 size=131072 n=15 fails=0 total_mean=1001.7 total_med=602.3 total_p90=1786.6 total_min=547.8 total_max=2723.8 stream_mean=972.3 stream_med=573.8 stream_p90=1803.2
-loss=4 RESULT hol proto=h2 tag=loss4 streams=8 size=131072 n=15 fails=0 total_mean=6606.7 total_med=7409.4 total_p90=8648.0 total_min=2960.8 total_max=9007.2 stream_mean=6053.4 stream_med=6386.3 stream_p90=8851.5
-loss=4 RESULT hol proto=h3 tag=loss4 streams=8 size=131072 n=15 fails=0 total_mean=2317.2 total_med=2524.7 total_p90=2786.6 total_min=628.0 total_max=3297.6 stream_mean=2245.0 stream_med=2445.1 stream_p90=2898.0
-RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=4118.7 event_ms=1610.1 max_gap_ms=405.0 reconnects=0
-RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=3899.3 event_ms=1610.4 max_gap_ms=106.0 reconnects=0
-RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=3897.3 event_ms=1610.3 max_gap_ms=106.6 reconnects=0
-RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=3899.4 event_ms=1610.7 max_gap_ms=108.4 reconnects=0
-RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=3891.1 event_ms=1608.8 max_gap_ms=106.7 reconnects=0
-RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=3974.8 event_ms=1610.0 max_gap_ms=296.2 reconnects=0
-RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=4059.6 event_ms=1610.3 max_gap_ms=348.8 reconnects=0
-RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=3998.8 event_ms=1609.1 max_gap_ms=290.5 reconnects=0
-RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=4005.5 event_ms=1610.9 max_gap_ms=287.6 reconnects=0
-RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=3898.3 event_ms=1609.6 max_gap_ms=105.5 reconnects=0
-RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4073.9 event_ms=1659.6 max_gap_ms=213.9 reconnects=1
-RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4071.9 event_ms=1660.2 max_gap_ms=210.6 reconnects=1
-RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4073.1 event_ms=1659.6 max_gap_ms=215.3 reconnects=1
-RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4083.3 event_ms=1660.2 max_gap_ms=213.9 reconnects=1
-RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4079.5 event_ms=1659.0 max_gap_ms=217.9 reconnects=1
-RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4075.4 event_ms=1659.3 max_gap_ms=210.9 reconnects=1
-RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4072.3 event_ms=1660.8 max_gap_ms=214.9 reconnects=1
-RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4077.3 event_ms=1658.2 max_gap_ms=216.2 reconnects=1
-RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4070.5 event_ms=1659.7 max_gap_ms=213.5 reconnects=1
-RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4072.6 event_ms=1660.8 max_gap_ms=213.7 reconnects=1
-RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3916.6 event_ms=1609.5 max_gap_ms=181.3 reconnects=0
-RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3943.2 event_ms=1609.6 max_gap_ms=216.7 reconnects=0
-RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3907.1 event_ms=1609.6 max_gap_ms=175.4 reconnects=0
-RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3928.9 event_ms=1609.4 max_gap_ms=196.9 reconnects=0
-RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3941.9 event_ms=1610.1 max_gap_ms=211.1 reconnects=0
-RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3907.2 event_ms=1609.9 max_gap_ms=173.9 reconnects=0
-RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3905.1 event_ms=1609.3 max_gap_ms=171.5 reconnects=0
-RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3933.8 event_ms=1610.5 max_gap_ms=199.3 reconnects=0
-RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3907.0 event_ms=1609.5 max_gap_ms=173.7 reconnects=0
-RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3909.7 event_ms=1609.8 max_gap_ms=176.7 reconnects=0
-RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4130.9 event_ms=1661.5 max_gap_ms=267.3 reconnects=1
-RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4136.1 event_ms=1663.2 max_gap_ms=269.2 reconnects=1
-RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4169.3 event_ms=1662.0 max_gap_ms=304.6 reconnects=1
-RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4130.9 event_ms=1660.7 max_gap_ms=267.0 reconnects=1
-RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4132.0 event_ms=1661.0 max_gap_ms=263.2 reconnects=1
-RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4129.5 event_ms=1661.6 max_gap_ms=268.0 reconnects=1
-RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4132.4 event_ms=1661.9 max_gap_ms=263.8 reconnects=1
-RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4178.2 event_ms=1660.8 max_gap_ms=312.5 reconnects=1
-RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4147.0 event_ms=1661.4 max_gap_ms=269.3 reconnects=1
-RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4185.4 event_ms=1662.0 max_gap_ms=308.6 reconnects=1
+rtt=100 RESULT handshake proto=h3 mode=resume n=30 ttfb_mean=105.3 med=105.1 p90=106.1 min=104.4 max=106.9 resumed=30 used0rtt=30
+loss=0 RESULT hol proto=h2 tag=loss0 streams=8 size=131072 n=15 fails=0 total_mean=610.9 total_med=610.7 total_p90=612.7 total_min=608.4 total_max=613.9 stream_mean=589.3 stream_med=609.3 stream_p90=612.7
+loss=0 RESULT hol proto=h3 tag=loss0 streams=8 size=131072 n=15 fails=0 total_mean=549.5 total_med=549.9 total_p90=550.2 total_min=547.4 total_max=550.8 stream_mean=542.6 stream_med=547.2 stream_p90=550.0
+loss=1 RESULT hol proto=h2 tag=loss1 streams=8 size=131072 n=15 fails=0 total_mean=1996.9 total_med=2022.9 total_p90=3365.4 total_min=612.6 total_max=3622.4 stream_mean=1927.6 stream_med=1972.3 stream_p90=3361.8
+loss=1 RESULT hol proto=h3 tag=loss1 streams=8 size=131072 n=15 fails=0 total_mean=788.0 total_med=557.3 total_p90=1105.9 total_min=548.4 total_max=2093.5 stream_mean=773.5 stream_med=552.8 stream_p90=1571.2
+loss=2 RESULT hol proto=h2 tag=loss2 streams=8 size=131072 n=15 fails=0 total_mean=3556.0 total_med=2969.8 total_p90=5331.2 total_min=906.0 total_max=6171.3 stream_mean=3339.7 stream_med=2872.4 stream_p90=5331.2
+loss=2 RESULT hol proto=h3 tag=loss2 streams=8 size=131072 n=15 fails=0 total_mean=1329.9 total_med=1155.9 total_p90=2178.3 total_min=553.3 total_max=2629.9 stream_mean=1299.5 stream_med=1152.2 stream_p90=2474.7
+loss=4 RESULT hol proto=h2 tag=loss4 streams=8 size=131072 n=15 fails=0 total_mean=7971.1 total_med=7454.1 total_p90=10064.2 total_min=5201.8 total_max=10471.9 stream_mean=7598.0 stream_med=7436.5 stream_p90=10103.9
+loss=4 RESULT hol proto=h3 tag=loss4 streams=8 size=131072 n=15 fails=0 total_mean=1867.6 total_med=1782.5 total_p90=2881.3 total_min=554.4 total_max=3728.4 stream_mean=1809.1 stream_med=1759.1 stream_p90=2976.4
+RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=4060.9 event_ms=1610.0 max_gap_ms=348.0 reconnects=0
+RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=3898.1 event_ms=1611.3 max_gap_ms=107.6 reconnects=0
+RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=4044.2 event_ms=1609.4 max_gap_ms=333.8 reconnects=0
+RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=3975.5 event_ms=1610.3 max_gap_ms=267.8 reconnects=0
+RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=4087.1 event_ms=1609.1 max_gap_ms=372.3 reconnects=0
+RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=4007.9 event_ms=1609.5 max_gap_ms=289.0 reconnects=0
+RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=3990.0 event_ms=1609.1 max_gap_ms=305.1 reconnects=0
+RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=3898.3 event_ms=1610.0 max_gap_ms=155.5 reconnects=0
+RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=3895.1 event_ms=1609.9 max_gap_ms=105.0 reconnects=0
+RESULT migrate proto=h3 kind=link size=8388608 got=8388608 ok=true total_ms=4000.9 event_ms=1609.4 max_gap_ms=291.8 reconnects=0
+RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4069.2 event_ms=1659.8 max_gap_ms=212.3 reconnects=1
+RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4073.4 event_ms=1659.5 max_gap_ms=213.1 reconnects=1
+RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4074.1 event_ms=1659.9 max_gap_ms=212.9 reconnects=1
+RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4073.1 event_ms=1660.1 max_gap_ms=214.2 reconnects=1
+RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4070.8 event_ms=1660.2 max_gap_ms=212.6 reconnects=1
+RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4078.1 event_ms=1660.3 max_gap_ms=218.5 reconnects=1
+RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4074.5 event_ms=1661.2 max_gap_ms=212.2 reconnects=1
+RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4072.6 event_ms=1661.3 max_gap_ms=214.4 reconnects=1
+RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4068.4 event_ms=1659.1 max_gap_ms=215.5 reconnects=1
+RESULT migrate proto=h2 kind=link size=8388608 got=8388608 ok=true total_ms=4073.9 event_ms=1660.6 max_gap_ms=213.8 reconnects=1
+RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3940.6 event_ms=1609.4 max_gap_ms=207.9 reconnects=0
+RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3907.4 event_ms=1609.2 max_gap_ms=173.8 reconnects=0
+RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3941.6 event_ms=1610.0 max_gap_ms=210.1 reconnects=0
+RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3917.3 event_ms=1608.6 max_gap_ms=183.5 reconnects=0
+RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3907.0 event_ms=1609.7 max_gap_ms=176.6 reconnects=0
+RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3930.1 event_ms=1610.6 max_gap_ms=199.4 reconnects=0
+RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3936.3 event_ms=1608.8 max_gap_ms=208.4 reconnects=0
+RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3927.6 event_ms=1608.3 max_gap_ms=194.4 reconnects=0
+RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3942.6 event_ms=1608.3 max_gap_ms=210.2 reconnects=0
+RESULT migrate proto=h3 kind=nat size=8388608 got=8388608 ok=true total_ms=3940.4 event_ms=1608.8 max_gap_ms=210.2 reconnects=0
+RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4126.9 event_ms=1659.9 max_gap_ms=264.1 reconnects=1
+RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4123.8 event_ms=1659.5 max_gap_ms=262.2 reconnects=1
+RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4133.6 event_ms=1660.6 max_gap_ms=267.5 reconnects=1
+RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4123.7 event_ms=1659.6 max_gap_ms=264.2 reconnects=1
+RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4122.4 event_ms=1660.0 max_gap_ms=262.1 reconnects=1
+RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4128.7 event_ms=1660.9 max_gap_ms=264.7 reconnects=1
+RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4133.6 event_ms=1662.1 max_gap_ms=268.1 reconnects=1
+RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4124.7 event_ms=1660.2 max_gap_ms=262.4 reconnects=1
+RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4127.5 event_ms=1660.0 max_gap_ms=267.2 reconnects=1
+RESULT migrate proto=h2 kind=nat size=8388608 got=8388608 ok=true total_ms=4165.5 event_ms=1658.4 max_gap_ms=305.2 reconnects=1
 # FIM
